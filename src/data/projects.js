@@ -42,7 +42,7 @@ export const projects = [
     codeUrl: "https://github.com/cicalecristian/G5-S1-U5.git",
   },
   {
-    title: "JutsMusic",
+    title: "JustMusic",
     category: "Music Discovery App",
     description:
       "App per cercare musica, artisti e gestire eventi live con possibilità di prenotare concerti.",

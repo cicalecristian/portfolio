@@ -12,8 +12,8 @@ function Projects() {
             Cinque lavori personali da raccontare bene.
           </h2>
           <p className="section__subtitle">
-            Ogni progetto contiene il link demo, repository, tecnologie e una
-            breve descrizione.
+            Ogni progetto contiene repository, tecnologie e una breve
+            descrizione.
           </p>
         </div>
 

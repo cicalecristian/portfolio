@@ -7,6 +7,7 @@ import Navbar from "./components/Navbar/Navbar.jsx"
 import Projects from "./components/Projects/Projects.jsx"
 import Skills from "./components/Skills/Skills.jsx"
 import "./App.css"
+import ErrorPage from "./components/ErrorPage/ErrorPage.jsx"
 
 function HomePage() {
   return (
@@ -28,6 +29,7 @@ function App() {
   return (
     <Routes>
       <Route path="/" element={<HomePage />} />
+      <Route path="*" element={<ErrorPage />} />
     </Routes>
   )
 }

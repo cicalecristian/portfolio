@@ -35,8 +35,8 @@ function Skills() {
             Stack moderno per creare applicazioni complete.
           </h2>
           <p className="section__subtitle">
-            Una selezione delle tecnologie che puoi mettere in evidenza nel
-            portfolio e collegare ai tuoi progetti personali.
+            Le tecnologie e gli strumenti che utilizzo per progettare e
+            sviluppare applicazioni web moderne, performanti e intuitive.
           </p>
         </div>
 
